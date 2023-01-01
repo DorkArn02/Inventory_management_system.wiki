@@ -19,6 +19,7 @@ A cél egy olyan nyilvántartó rendszer fejlesztése volt, amelyben lehetséges
 - Lehetőség a kategóriák kezeléséhez. Van egy űrlap, ahol lehet hozzáadni új kategóriákat és ezen létrehozott kategóriák megjelennek egy táblázatban. Lehet törölni a kategóriákat, illetve módosítani a kategóriák nevét.
 - Lehetőség a rendelések rögzítéséhez. Itt van egy űrlap, ahol be kell állítani a várható érkezési időt és a rendelt termékeket fel kell sorolni. Ha a várható időn belül megérkezik a rendelés, akkor a teljesített érték igazzá válik a rendszeren belül.
 - Egy adott termék tartozhat több kategóriába is pl.: laptop az elektronikai eszközökhöz tartozik és a gaming kategóriába
+- A termékek darabszámát lehessen látni, tehát hogy hány termék van éppen raktáron, és termék hozzáadásakor és kivételekor a tranzakciók táblában kerül rögzítésre egy bejegyzés, amiből tudni lehet, hogy valaki módosította egy adott termék darabszámát a raktárban.
 
 ## Elérhető funkciók
 - Termékek
@@ -48,6 +49,9 @@ A cél egy olyan nyilvántartó rendszer fejlesztése volt, amelyben lehetséges
   - `addProductToStorage(Integer product_id, Integer quantity)` - Adott mennyiségű termék felvétele a raktárba
   - `removeProductFromStorage(Integer product_id, Integer quantity)` - Adott mennyiségű termék elvétele a raktárból
   - `getProductsFromStorage()` - Terméklista lekérdezése
+- Tranzakció
+  - `getTransactions()` - Tranzakciók kiíratása
+  - `getTransactionById(Integer id)` - Adott azonosítójú tranzakció lekérdezése
 
 ## UML használati esetdiagram
 
