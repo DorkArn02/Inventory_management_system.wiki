@@ -6,7 +6,10 @@
  - [Elérhető funkciók](#Elérhető-funkciók)
  - [UML használati esetdiagram](#UML-használati-esetdiagram)
  - [UML osztálydiagram](#UML-osztálydiagram)
+ - [UML szekvenciadiagram](#UML-szekvenciadiagram)
  - [ER-model](#ER-model)
+ - [Tesztelés a Postman segítségével](#Tesztelés-a-Postman-segítségével)
+ - [Tesztelés a Swagger segítségével](#Tesztelés-a-Swagger-segítségével)
  - [Értékelés](#Értékelés)
 
 
@@ -55,15 +58,30 @@ A cél egy olyan nyilvántartó rendszer fejlesztése volt, amelyben lehetséges
 
 ## UML használati esetdiagram
 
-![image](https://user-images.githubusercontent.com/28065716/205451294-cae5dda8-3ebc-44ec-b51f-abf9102146f3.png)
+![image](https://user-images.githubusercontent.com/28065716/211101744-9c5b98eb-5a1c-4218-82f2-bda002c4213e.png)
 
 ## UML osztálydiagram
 
 ![image](https://user-images.githubusercontent.com/28065716/205450509-beac11ec-5e13-4f8e-8a28-8c8e4151ffb3.png)
 
-## ER-model
-![database_layout](https://user-images.githubusercontent.com/28065716/209709789-52fa088a-8205-400b-a5de-ddba3a4c1e1c.png)
+## UML szekveciadiagram
 
+![image](https://user-images.githubusercontent.com/28065716/211097498-19e82897-c6a5-4aa6-8578-ee7bf816d55c.png)
+
+## ER-model
+![database_layout](https://github.com/DorkArn02/Inventory_management_system/blob/master/database_layout.png)
+
+## Tesztelés a Postman segítségével
+
+A Spring Boot backend által megnyitott API végpontok tesztelhetők Postman segítéségével (GET, PUT, POST, DELETE).
+
+![image](https://user-images.githubusercontent.com/28065716/211097782-b7da6f03-587f-466d-9deb-f36ff927ae02.png)
+
+## Tesztelés a Swagger segítségével
+
+A Swagger egy olyan dependency, ami segítségével lehet automatikus generálni dokumentáció a REST API végpontokhoz. Ha az alkalmazást fejlesztés közben futtatjuk, akkor elérhető a http://localhost:8080/swagger-ui/index.html#/ címen.
+
+![image](https://user-images.githubusercontent.com/28065716/211098362-d90cd596-e876-4f3f-b498-b557ff42d995.png)
 
 ## Értékelés
 A Raktárkezelő rendszer program fejlesztése a határidőn belül elkészült. A fejlesztési feladatokat négy részre bontottuk, 1. személy készítette el a backend alkalmazást, 2. személy tesztelte az alkalmazást Postman segítségével, 3. személy készítette el az UML diagramokat és a 4. személy dokumentációt végezte el. A leírt követelmények szerint jártunk el a fejlesztés során. A backend alkalmazást Spring Boot keretrendszer segítségével alkottuk meg. Az API végpontok felsorolva: `products, orders, category, storage`. Az alkalmazás teszteléséhez használtuk a `Postman` nevezetű programot, amely segítéségével API-hívásokat tudtunk kezdeményezni a backend felé. Az API végpontok teszteléséhez használt Postman fájl mellékelve elérhető az alábbi linken: https://pastebin.com/8A2jGZPh. Az alkalmazás fejlesztése során szem előtt tartottuk a REST API követelményeit, a megfelelő HTTP-metódusokat használtuk a program fejlesztése során. 
