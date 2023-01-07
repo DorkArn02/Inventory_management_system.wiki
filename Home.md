@@ -7,6 +7,7 @@
  - [UML használati esetdiagram](#UML-használati-esetdiagram)
  - [UML osztálydiagram](#UML-osztálydiagram)
  - [UML szekvenciadiagram](#UML-szekvenciadiagram)
+ - [UML tevékenység diagram](#UML-tevékenység-diagram)
  - [ER-model](#ER-model)
  - [Tesztelés a Postman segítségével](#Tesztelés-a-Postman-segítségével)
  - [Tesztelés a Swagger segítségével](#Tesztelés-a-Swagger-segítségével)
@@ -66,7 +67,13 @@ A cél egy olyan nyilvántartó rendszer fejlesztése volt, amelyben lehetséges
 
 ## UML szekveciadiagram
 
+![image](https://user-images.githubusercontent.com/28065716/211171229-d7440b1d-bfb7-4d30-803b-eaef60d6de24.png)
+
 ![image](https://user-images.githubusercontent.com/28065716/211097498-19e82897-c6a5-4aa6-8578-ee7bf816d55c.png)
+
+## UML tevékenység diagram
+
+![image](https://user-images.githubusercontent.com/28065716/211171244-57bfdc07-5310-41f5-ba78-2afbe266cb8a.png)
 
 ## ER-model
 ![database_layout](https://github.com/DorkArn02/Inventory_management_system/blob/master/database_layout.png)
